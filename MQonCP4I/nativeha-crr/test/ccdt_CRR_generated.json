@@ -1,0 +1,51 @@
+{
+  "channel":
+  [
+    {
+      "general":
+      {
+        "description": "MQ channel details"
+      },
+      "name": "MQ01HACHL",
+      "clientConnection":
+      {
+        "connection":
+        [
+          {
+            "host": "student1-mq01ha-ibm-mq-qm-student1.apps.699871f7da1a5630ac83905f.am1.techzone.ibm.com",
+            "port": 443
+          }
+        ],
+        "queueManager": "mq01ha"
+      },
+      "transmissionSecurity":
+      {
+        "cipherSpecification": "ANY_TLS12_OR_HIGHER"
+      },
+	  "type": "clientConnection"
+    },
+    {
+      "general":
+      {
+        "description": "MQ channel details"
+      },
+      "name": "MQ01HACHL",
+      "clientConnection":
+      {
+        "connection":
+        [
+          {
+            "host": "student1-mq01ha-ibm-mq-qm-student1.apps.699871f7da1a5630ac83905f.am1.techzone.ibm.com",
+            "port": 443
+          }
+        ],
+        "queueManager": "mq01ha"
+      },
+      "transmissionSecurity":
+      {
+        "cipherSpecification": "ANY_TLS12_OR_HIGHER"
+      },
+	  "type": "clientConnection"
+    }
+  ]
+}EOF

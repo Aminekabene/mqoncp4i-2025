@@ -1,0 +1,75 @@
+03/03/26 16:11:01 - Process(66.3) User(mqm) Program(amqzmuc0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0) QMgr(dd0f57a6d5fe)
+                    Time(2026-03-03T16:11:01.899Z)
+                    CommentInsert1(Linux 6.12.72-linuxkit (MQ Linux (x86-64 platform) 64-bit))
+                    CommentInsert2(/opt/mqm (Installation1))
+                    CommentInsert3(9.2.4.0 (p924-L211105.DE))
+                   
+AMQ6287I: IBM MQ V9.2.4.0 (p924-L211105.DE).
+
+EXPLANATION:
+IBM MQ system information: 
+Host Info         :- Linux 6.12.72-linuxkit (MQ Linux (x86-64 platform) 64-bit)
+
+Installation      :- /opt/mqm (Installation1) 
+Version           :- 9.2.4.0 (p924-L211105.DE)
+ACTION:
+None.
+----- amqxeida.c : 6685 -------------------------------------------------------
+03/03/26 16:11:01 - Process(66.3) User(mqm) Program(amqzmuc0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0) QMgr(dd0f57a6d5fe)
+                    Time(2026-03-03T16:11:01.894Z)
+                    ArithInsert2(1)
+                    CommentInsert1(LOGGER-IO)
+                   
+AMQ5051I: The queue manager task 'LOGGER-IO' has started.
+
+EXPLANATION:
+The critical utility task manager has started the LOGGER-IO task. This task has
+now started 1 times.
+ACTION:
+None.
+----- amqzmut0.c : 1865 -------------------------------------------------------
+03/03/26 16:11:01 - Process(66.4) User(mqm) Program(amqzmuc0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0) QMgr(dd0f57a6d5fe)
+                    Time(2026-03-03T16:11:01.929Z)
+                    ArithInsert2(1)
+                    CommentInsert1(CHECKPOINT)
+                   
+AMQ5051I: The queue manager task 'CHECKPOINT' has started.
+
+EXPLANATION:
+The critical utility task manager has started the CHECKPOINT task. This task
+has now started 1 times.
+ACTION:
+None.
+----- amqzmut0.c : 1865 -------------------------------------------------------
+03/03/26 16:11:01 - Process(66.1) User(mqm) Program(amqzmuc0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0) QMgr(dd0f57a6d5fe)
+                    Time(2026-03-03T16:11:01.936Z)
+                    CommentInsert1(CHECKPOINT)
+                   
+AMQ5041I: The queue manager task 'CHECKPOINT' has ended.
+
+EXPLANATION:
+The queue manager task CHECKPOINT has ended.
+ACTION:
+None.
+----- amqzmut0.c : 3874 -------------------------------------------------------
+03/03/26 16:11:01 - Process(66.1) User(mqm) Program(amqzmuc0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0) QMgr(dd0f57a6d5fe)
+                    Time(2026-03-03T16:11:01.942Z)
+                    CommentInsert1(LOGGER-IO)
+                   
+AMQ5041I: The queue manager task 'LOGGER-IO' has ended.
+
+EXPLANATION:
+The queue manager task LOGGER-IO has ended.
+ACTION:
+None.
+----- amqzmut0.c : 3874 -------------------------------------------------------

@@ -1,0 +1,725 @@
+03/03/26 16:11:01 - Process(58.2) User(mqm) Program(crtmqm)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:01.745Z)
+                    CommentInsert1(Linux 6.12.72-linuxkit (MQ Linux (x86-64 platform) 64-bit))
+                    CommentInsert2(/opt/mqm (Installation1))
+                    CommentInsert3(9.2.4.0 (p924-L211105.DE))
+                   
+AMQ6287I: IBM MQ V9.2.4.0 (p924-L211105.DE).
+
+EXPLANATION:
+IBM MQ system information: 
+Host Info         :- Linux 6.12.72-linuxkit (MQ Linux (x86-64 platform) 64-bit)
+
+Installation      :- /opt/mqm (Installation1) 
+Version           :- 9.2.4.0 (p924-L211105.DE)
+ACTION:
+None.
+----- amqxeida.c : 6685 -------------------------------------------------------
+03/03/26 16:11:01 - Process(58.2) User(mqm) Program(crtmqm)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:01.743Z)
+                    ArithInsert1(5) ArithInsert2(58)
+                    CommentInsert1(SIGTRAP)
+                   
+AMQ6209W: An unexpected asynchronous signal (5 : SIGTRAP) has been received and
+ignored.
+
+EXPLANATION:
+Process 58 received an unexpected asynchronous signal and ignored it. This has
+not caused an error but the source of the signal should be determined as it is
+likely that the signal has been generated externally to IBM MQ.
+ACTION:
+Determine the source of the signal and prevent it from re-occurring.
+----- amqxfdcx.c : 1071 -------------------------------------------------------
+03/03/26 16:11:01 - Process(58.2) User(mqm) Program(crtmqm)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:01.753Z)
+                    ArithInsert1(58)
+                    CommentInsert2(/mnt/mqm/data/errors/AMQ58.0.FDC)
+                    CommentInsert3(XC267011)
+                   
+AMQ6183W: An internal IBM MQ error has occurred.
+
+EXPLANATION:
+An error has been detected, and the IBM MQ error recording routine has been
+called. The failing process is process 58. An FFST containing diagnostic data
+has been written to '/mnt/mqm/data/errors/AMQ58.0.FDC' with probe 'XC267011'.
+ACTION:
+Use the standard facilities supplied with your system to record the problem
+identifier and to save any generated output files. Use either the MQ Support
+site: https://www.ibm.com/support/home/, or IBM Support Assistant (ISA):
+https://www.ibm.com/support/home/product/C100515X13178X21/other_software/ibm_support_assistant,
+to see whether a solution is already available.  If you are unable to find a
+match, contact your IBM support center.  Do not discard these files until the
+problem has been resolved.
+----- amqxfdcx.c : 1122 -------------------------------------------------------
+03/03/26 16:11:01 - Process(58.1) User(mqm) Program(crtmqm)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:01.960Z)
+                    CommentInsert3(dd0f57a6d5fe)
+                   
+AMQ8001I: IBM MQ queue manager 'dd0f57a6d5fe' created.
+
+EXPLANATION:
+IBM MQ queue manager 'dd0f57a6d5fe' created.
+ACTION:
+None.
+----- amqzsly0.c : 2618 -------------------------------------------------------
+03/03/26 16:11:01 - Process(58.2) User(mqm) Program(crtmqm)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:01.964Z)
+                    ArithInsert1(5) ArithInsert2(58)
+                    CommentInsert1(SIGTRAP)
+                   
+AMQ6209W: An unexpected asynchronous signal (5 : SIGTRAP) has been received and
+ignored.
+
+EXPLANATION:
+Process 58 received an unexpected asynchronous signal and ignored it. This has
+not caused an error but the source of the signal should be determined as it is
+likely that the signal has been generated externally to IBM MQ.
+ACTION:
+Determine the source of the signal and prevent it from re-occurring.
+----- amqxfdcx.c : 1071 -------------------------------------------------------
+03/03/26 16:11:01 - Process(58.2) User(mqm) Program(crtmqm)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:01.965Z)
+                    ArithInsert1(58)
+                    CommentInsert2(/mnt/mqm/data/errors/AMQ58.0.FDC)
+                    CommentInsert3(XC267011)
+                   
+AMQ6183W: An internal IBM MQ error has occurred.
+
+EXPLANATION:
+An error has been detected, and the IBM MQ error recording routine has been
+called. The failing process is process 58. An FFST containing diagnostic data
+has been written to '/mnt/mqm/data/errors/AMQ58.0.FDC' with probe 'XC267011'.
+ACTION:
+Use the standard facilities supplied with your system to record the problem
+identifier and to save any generated output files. Use either the MQ Support
+site: https://www.ibm.com/support/home/, or IBM Support Assistant (ISA):
+https://www.ibm.com/support/home/product/C100515X13178X21/other_software/ibm_support_assistant,
+to see whether a solution is already available.  If you are unable to find a
+match, contact your IBM support center.  Do not discard these files until the
+problem has been resolved.
+----- amqxfdcx.c : 1122 -------------------------------------------------------
+03/03/26 16:11:02 - Process(88.1) User(mqm) Program(amqzxma0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:02.056Z)
+                    ArithInsert1(1073766681) ArithInsert2(504)
+                    CommentInsert1(chmod())
+                    CommentInsert2(/mnt/mqm/data/errors/AMQ88.0.FDC)
+                    CommentInsert3(XY465010)
+                   
+AMQ6119S: An internal IBM MQ error has occurred (chmod())
+
+EXPLANATION:
+MQ detected an unexpected error when calling the operating system. The MQ error
+recording routine has been called. An FFST containing diagnostic data has been
+written to '/mnt/mqm/data/errors/AMQ88.0.FDC' with probe 'XY465010'.
+ACTION:
+Use the standard facilities supplied with your system to record the problem
+identifier and to save any generated output files. Use either the MQ Support
+site: https://www.ibm.com/support/home/, or IBM Support Assistant (ISA):
+https://www.ibm.com/support/home/product/C100515X13178X21/other_software/ibm_support_assistant,
+to see whether a solution is already available.  If you are unable to find a
+match, contact your IBM support center.  Do not discard these files until the
+problem has been resolved.
+----- amqxfdcx.c : 1071 -------------------------------------------------------
+03/03/26 16:11:02 - Process(88.1) User(mqm) Program(amqzxma0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:02.061Z)
+                    ArithInsert1(88)
+                    CommentInsert1(dd0f57a6d5fe)
+                    CommentInsert2(/mnt/mqm/data/errors/AMQ88.0.FDC)
+                    CommentInsert3(XY465010)
+                   
+AMQ6184W: An internal IBM MQ error has occurred on queue manager dd0f57a6d5fe.
+
+EXPLANATION:
+An error has been detected, and the IBM MQ error recording routine has been
+called. The failing process is process 88. An FFST containing diagnostic data
+has been written to '/mnt/mqm/data/errors/AMQ88.0.FDC' with probe 'XY465010'.
+ACTION:
+Use the standard facilities supplied with your system to record the problem
+identifier and to save any generated output files. Use either the MQ Support
+site: https://www.ibm.com/support/home/, or IBM Support Assistant (ISA):
+https://www.ibm.com/support/home/product/C100515X13178X21/other_software/ibm_support_assistant,
+to see whether a solution is already available.  If you are unable to find a
+match, contact your IBM support center.  Do not discard these files until the
+problem has been resolved.
+----- amqxfdcx.c : 1116 -------------------------------------------------------
+03/03/26 16:11:02 - Process(88.1) User(mqm) Program(amqzxma0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:02.222Z)
+                    ArithInsert1(1073766681)
+                    CommentInsert2(/mnt/mqm/data/errors/AMQ88.0.FDC)
+                    CommentInsert3(ZX001030)
+                   
+AMQ6119S: An internal IBM MQ error has occurred ()
+
+EXPLANATION:
+MQ detected an unexpected error when calling the operating system. The MQ error
+recording routine has been called. An FFST containing diagnostic data has been
+written to '/mnt/mqm/data/errors/AMQ88.0.FDC' with probe 'ZX001030'.
+ACTION:
+Use the standard facilities supplied with your system to record the problem
+identifier and to save any generated output files. Use either the MQ Support
+site: https://www.ibm.com/support/home/, or IBM Support Assistant (ISA):
+https://www.ibm.com/support/home/product/C100515X13178X21/other_software/ibm_support_assistant,
+to see whether a solution is already available.  If you are unable to find a
+match, contact your IBM support center.  Do not discard these files until the
+problem has been resolved.
+----- amqxfdcx.c : 1071 -------------------------------------------------------
+03/03/26 16:11:02 - Process(88.1) User(mqm) Program(amqzxma0)
+                    Host(dd0f57a6d5fe) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:11:02.222Z)
+                    ArithInsert1(88)
+                    CommentInsert1(dd0f57a6d5fe)
+                    CommentInsert2(/mnt/mqm/data/errors/AMQ88.0.FDC)
+                    CommentInsert3(ZX001030)
+                   
+AMQ6184W: An internal IBM MQ error has occurred on queue manager dd0f57a6d5fe.
+
+EXPLANATION:
+An error has been detected, and the IBM MQ error recording routine has been
+called. The failing process is process 88. An FFST containing diagnostic data
+has been written to '/mnt/mqm/data/errors/AMQ88.0.FDC' with probe 'ZX001030'.
+ACTION:
+Use the standard facilities supplied with your system to record the problem
+identifier and to save any generated output files. Use either the MQ Support
+site: https://www.ibm.com/support/home/, or IBM Support Assistant (ISA):
+https://www.ibm.com/support/home/product/C100515X13178X21/other_software/ibm_support_assistant,
+to see whether a solution is already available.  If you are unable to find a
+match, contact your IBM support center.  Do not discard these files until the
+problem has been resolved.
+----- amqxfdcx.c : 1116 -------------------------------------------------------
+03/03/26 16:12:09 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(cb0a99122a98) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:12:09.313Z)
+                    ArithInsert1(408)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_environment_init)
+                   
+AMQ9660E: SSL key repository: password stash file absent or unusable.
+
+EXPLANATION:
+The SSL key repository cannot be used because MQ cannot obtain a password to
+access it. Reasons giving rise to this error include: 
+(a) the key database file and password stash file are not present in the
+  location configured for the key repository, 
+(b) the key database file exists in the correct place but that no password
+  stash file has been created for it, 
+(c) the files are present in the correct place but the userid under which MQ is
+  running does not have permission to read them, 
+(d) one or both of the files are corrupt. 
+
+The channel is 'MQ01HACHL'; in some cases its name cannot be determined and so
+is shown as '????'. The channel did not start.
+ACTION:
+Ensure that the key repository variable is set to where the key database file
+is. Ensure that a password stash file has been associated with the key database
+file in the same directory, and that the userid under which MQ is running has
+read access to both files. If both are already present and readable in the
+correct place, delete and recreate them. Restart the channel.
+----- amqccisa.c : 7592 -------------------------------------------------------
+03/03/26 16:13:08 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(b323afbe3e74) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:13:08.864Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_init)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:14:49 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(da922580e74f) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:14:49.091Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(414) ArithInsert2(575010)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2([Class=]GSKVALMethod::X509[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm[Class=]GSKVALMethod::PKIX[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm)
+                    CommentInsert3(9 (169.46.63.9)(443))
+                   
+AMQ9633E: Bad SSL certificate for channel 'MQ01HACHL'.
+
+EXPLANATION:
+A certificate encountered during SSL handshaking is regarded as bad for one of
+the following reasons: 
+(a) it was formatted incorrectly and could not be validated 
+(b) it was formatted correctly but failed validation against the Certification
+  Authority (CA) root and other certificates held on the local system 
+(c) it was found in a Certification Revocation List (CRL) on an LDAP server 
+(d) a CRL was specified but the CRL could not be found on the LDAP server 
+(e) an OCSP responder has indicated that it is revoked 
+(f) The keysize of the certificate is too small for the configured limit.
+  (MinimumRSAKeySize) 
+
+The channel is 'MQ01HACHL'; in some cases its name cannot be determined and so
+is shown as '????'. The remote host is '9 (169.46.63.9)(443)'. The channel did
+not start. 
+
+The details of the certificate which could not be validated are
+'[Class=]GSKVALMethod::X509[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm[Class=]GSKVALMethod::PKIX[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm'.
+
+
+The certificate validation error was 575010.
+ACTION:
+Check which of the possible causes applies on your system. Correct the error,
+and restart the channel. 
+
+This error might indicate that the remote end of the channel is configured to
+send the wrong certificate. Check the certificate label configuration at the
+remote end of the channel and ensure that the local key repository contains all
+of the necessary CA certificates.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:16:22 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(df1538284624) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:16:22.318Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(414) ArithInsert2(575010)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2([Class=]GSKVALMethod::X509[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm[Class=]GSKVALMethod::PKIX[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm)
+                    CommentInsert3(9 (169.46.63.9)(443))
+                   
+AMQ9633E: Bad SSL certificate for channel 'MQ01HACHL'.
+
+EXPLANATION:
+A certificate encountered during SSL handshaking is regarded as bad for one of
+the following reasons: 
+(a) it was formatted incorrectly and could not be validated 
+(b) it was formatted correctly but failed validation against the Certification
+  Authority (CA) root and other certificates held on the local system 
+(c) it was found in a Certification Revocation List (CRL) on an LDAP server 
+(d) a CRL was specified but the CRL could not be found on the LDAP server 
+(e) an OCSP responder has indicated that it is revoked 
+(f) The keysize of the certificate is too small for the configured limit.
+  (MinimumRSAKeySize) 
+
+The channel is 'MQ01HACHL'; in some cases its name cannot be determined and so
+is shown as '????'. The remote host is '9 (169.46.63.9)(443)'. The channel did
+not start. 
+
+The details of the certificate which could not be validated are
+'[Class=]GSKVALMethod::X509[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm[Class=]GSKVALMethod::PKIX[Issuer=]CN=selfsigned-ca[#=]364ffc48d3aa43255110b59141ecf985c8daf28e[Subject=]CN=mq01ha-qm'.
+
+
+The certificate validation error was 575010.
+ACTION:
+Check which of the possible causes applies on your system. Correct the error,
+and restart the channel. 
+
+This error might indicate that the remote end of the channel is configured to
+send the wrong certificate. Check the certificate label configuration at the
+remote end of the channel and ensure that the local key repository contains all
+of the necessary CA certificates.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:21:41 - Process(1.3) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:21:41.042Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_init)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:21:41 - Process(1.3) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:21:41.114Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_init)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:21:42 - Process(1.3) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:21:42.062Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_init)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:21:42 - Process(1.3) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:21:42.389Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_init)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:21:44 - Process(1.3) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:21:44.347Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_init)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 16:21:44 - Process(1.3) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T16:21:44.826Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_init)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 9186 -------------------------------------------------------
+03/03/26 17:13:51 - Process(1.4) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T17:13:51.250Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 17:29:19 - Process(1.6) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T17:29:19.562Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 17:29:31 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T17:29:31.193Z)
+                    RemoteHost(169.46.63.9)
+                    CommentInsert1(169.46.63.9(443))
+                    CommentInsert2(TCP/IP)
+                   
+AMQ9213E: A communications error for TCP/IP occurred.
+
+EXPLANATION:
+An unexpected error occurred in communications.
+ACTION:
+The return code from the TCP/IP call was 0 (X'0'). Record these values and tell
+the systems administrator.
+----- amqccaxa.c : 1232 -------------------------------------------------------
+03/03/26 17:29:31 - Process(1.4) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T17:29:31.192Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 17:29:35 - Process(1.8) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T17:29:35.338Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 18:02:27 - Process(1.6) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:02:27.338Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 18:02:27 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:02:27.338Z)
+                    RemoteHost(169.46.63.9)
+                    CommentInsert1(169.46.63.9(443))
+                    CommentInsert2(TCP/IP)
+                   
+AMQ9213E: A communications error for TCP/IP occurred.
+
+EXPLANATION:
+An unexpected error occurred in communications.
+ACTION:
+The return code from the TCP/IP call was 0 (X'0'). Record these values and tell
+the systems administrator.
+----- amqccaxa.c : 1232 -------------------------------------------------------
+03/03/26 18:02:40 - Process(1.9) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:02:40.390Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 18:03:32 - Process(1.8) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:03:32.665Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 18:03:32 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:03:32.665Z)
+                    RemoteHost(169.46.63.9)
+                    CommentInsert1(169.46.63.9(443))
+                    CommentInsert2(TCP/IP)
+                   
+AMQ9213E: A communications error for TCP/IP occurred.
+
+EXPLANATION:
+An unexpected error occurred in communications.
+ACTION:
+The return code from the TCP/IP call was 0 (X'0'). Record these values and tell
+the systems administrator.
+----- amqccaxa.c : 1232 -------------------------------------------------------
+03/03/26 18:03:45 - Process(1.11) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:03:45.703Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 18:29:03 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:29:03.357Z)
+                    RemoteHost(169.46.63.9)
+                    CommentInsert1(169.46.63.9(443))
+                    CommentInsert2(TCP/IP)
+                   
+AMQ9213E: A communications error for TCP/IP occurred.
+
+EXPLANATION:
+An unexpected error occurred in communications.
+ACTION:
+The return code from the TCP/IP call was 0 (X'0'). Record these values and tell
+the systems administrator.
+----- amqccaxa.c : 1232 -------------------------------------------------------
+03/03/26 18:29:03 - Process(1.10) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:29:03.358Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 18:38:07 - Process(1.13) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T18:38:07.712Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
