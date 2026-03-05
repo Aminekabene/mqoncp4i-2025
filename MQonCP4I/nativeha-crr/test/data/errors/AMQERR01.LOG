@@ -1,0 +1,125 @@
+03/03/26 20:55:45 - Process(1.12) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T20:55:45.611Z)
+                    CommentInsert1(Linux 6.12.72-linuxkit (MQ Linux (x86-64 platform) 64-bit))
+                    CommentInsert2(/opt/mqm (Installation1))
+                    CommentInsert3(9.2.4.0 (p924-L211105.DE))
+                   
+AMQ6287I: IBM MQ V9.2.4.0 (p924-L211105.DE).
+
+EXPLANATION:
+IBM MQ system information: 
+Host Info         :- Linux 6.12.72-linuxkit (MQ Linux (x86-64 platform) 64-bit)
+
+Installation      :- /opt/mqm (Installation1) 
+Version           :- 9.2.4.0 (p924-L211105.DE)
+ACTION:
+None.
+----- amqxeida.c : 6685 -------------------------------------------------------
+03/03/26 20:55:45 - Process(1.12) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T20:55:45.519Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 20:55:45 - Process(1.1) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T20:55:45.519Z)
+                    RemoteHost(169.46.63.9)
+                    CommentInsert1(169.46.63.9(443))
+                    CommentInsert2(TCP/IP)
+                   
+AMQ9213E: A communications error for TCP/IP occurred.
+
+EXPLANATION:
+An unexpected error occurred in communications.
+ACTION:
+The return code from the TCP/IP call was 0 (X'0'). Record these values and tell
+the systems administrator.
+----- amqccaxa.c : 1232 -------------------------------------------------------
+03/03/26 20:55:45 - Process(1.13) User(mqm) Program(amqsphac)
+                    Host(1f0d1f6fe44e) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T20:55:45.656Z)
+                    ArithInsert1(1013)
+                    CommentInsert1(/mnt/mqm/ccdt_CRR_generated.json)
+                   
+AMQ9518E: File '/mnt/mqm/ccdt_CRR_generated.json' not found.
+
+EXPLANATION:
+The program requires that the file '/mnt/mqm/ccdt_CRR_generated.json' is
+present and available.
+ACTION:
+This error may be caused by the program specifying an incorrect file location
+programmatically via MQCNO value through CCDTUrlPtr or CCDTUrlOffset. If the
+program has not specified the file location, the environment variables
+MQCHLLIB, MQCHLTAB or MQCCDTURL may have been specified. If none of these
+environment variables are set, the location of the file may have been specified
+in the mqclient.ini through ChannelDefinitionDirectory and
+ChannelDefinitionFile attributes under the Channels stanza. If the location was
+not configured programmatically, by environment variable or by mqclient.ini
+values then '/mnt/mqm/ccdt_CRR_generated.json' represents a default location
+and filename for this installation. Ensure that file location is correctly
+configured and that the file is available to the program.
+----- amqrcdfa.c : 619 --------------------------------------------------------
+03/03/26 21:52:07 - Process(1.15) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T21:52:07.832Z)
+                    RemoteHost(169.46.63.9)
+                    ArithInsert1(406)
+                    CommentInsert1(MQ01HACHL)
+                    CommentInsert2(gsk_secure_soc_read)
+                   
+AMQ9638E: SSL communications error for channel 'MQ01HACHL'.
+
+EXPLANATION:
+An unexpected SSL communications error occurred for a channel, as reported in
+the preceding messages. The channel is 'MQ01HACHL'; in some cases its name
+cannot be determined and so is shown as '????'. The channel did not start.
+ACTION:
+Investigate the problem reported in the preceding messages. Review the local
+and remote console logs for reports of network errors. Correct the errors and
+restart the channel.
+----- amqccisa.c : 11368 ------------------------------------------------------
+03/03/26 21:52:07 - Process(1.16) User(mqm) Program(amqsghac)
+                    Host(756e905f0cc7) Installation(Installation1)
+                    VRMF(9.2.4.0)
+                    Time(2026-03-03T21:52:07.921Z)
+                    ArithInsert1(1013)
+                    CommentInsert1(/mnt/mqm/ccdt_CRR_generated.json)
+                   
+AMQ9518E: File '/mnt/mqm/ccdt_CRR_generated.json' not found.
+
+EXPLANATION:
+The program requires that the file '/mnt/mqm/ccdt_CRR_generated.json' is
+present and available.
+ACTION:
+This error may be caused by the program specifying an incorrect file location
+programmatically via MQCNO value through CCDTUrlPtr or CCDTUrlOffset. If the
+program has not specified the file location, the environment variables
+MQCHLLIB, MQCHLTAB or MQCCDTURL may have been specified. If none of these
+environment variables are set, the location of the file may have been specified
+in the mqclient.ini through ChannelDefinitionDirectory and
+ChannelDefinitionFile attributes under the Channels stanza. If the location was
+not configured programmatically, by environment variable or by mqclient.ini
+values then '/mnt/mqm/ccdt_CRR_generated.json' represents a default location
+and filename for this installation. Ensure that file location is correctly
+configured and that the file is available to the program.
+----- amqrcdfa.c : 619 --------------------------------------------------------
