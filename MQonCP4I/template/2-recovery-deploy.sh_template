@@ -4,8 +4,12 @@
 #
 source ../../setup.properties
 echo "Logging into Cluster 2 to setup recovery QMgr"
-#oc login https://api.67c20883d1ee7bb0b5beada0.am1.techzone.ibm.com:6443 -u student8 -p welcometoFSMpot
-oc login $OCP_CLUSTER2 -u $OCP_CLUSTER_USER2 -p $OCP_CLUSTER_PASSWORD2 > /dev/null 2>&1
+# Use token-based authentication if available, otherwise fall back to username/password
+if [ ! -z "$OCP_CLUSTER2_TOKEN" ]; then
+  oc login --token=$OCP_CLUSTER2_TOKEN --server=$OCP_CLUSTER2 > /dev/null 2>&1
+else
+  oc login $OCP_CLUSTER2 -u $OCP_CLUSTER_USER2 -p $OCP_CLUSTER_PASSWORD2 > /dev/null 2>&1
+fi
 
 oc project $TARGET_NAMESPACE
 export HA_DIR_DEPLOY="nativeha-crr/deploy"

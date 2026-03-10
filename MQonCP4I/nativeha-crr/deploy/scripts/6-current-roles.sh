@@ -19,16 +19,26 @@ export QMname=$1
 ##    NOTE:  Make sure to logon to the recovery openshift cluster
 ####
 # Logon to the Live Cluster
-##echo "Logon to OpenShift Cluster 1" 
-oc login ${OCP_CLUSTER1} -u ${OCP_CLUSTER_USER1} -p ${OCP_CLUSTER_PASSWORD1} > /dev/null 2>&1
+##echo "Logon to OpenShift Cluster 1"
+# Use token-based authentication if available, otherwise fall back to username/password
+if [ ! -z "$OCP_CLUSTER1_TOKEN" ]; then
+  oc login --token=${OCP_CLUSTER1_TOKEN} --server=${OCP_CLUSTER1} > /dev/null 2>&1
+else
+  oc login ${OCP_CLUSTER1} -u ${OCP_CLUSTER_USER1} -p ${OCP_CLUSTER_PASSWORD1} > /dev/null 2>&1
+fi
 
 export CURRENT_ROLE=$(oc get QueueManager $QMname -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}')
 echo "Cluster 1 - Role is: ${bold}${CURRENT_ROLE}${normal}" 
 
 echo ""
 # Logon to the Recovery cluster
-##echo "Logon to OpenShift Cluster 2" 
-oc login ${OCP_CLUSTER2} -u ${OCP_CLUSTER_USER2} -p ${OCP_CLUSTER_PASSWORD2} > /dev/null 2>&1
+##echo "Logon to OpenShift Cluster 2"
+# Use token-based authentication if available, otherwise fall back to username/password
+if [ ! -z "$OCP_CLUSTER2_TOKEN" ]; then
+  oc login --token=${OCP_CLUSTER2_TOKEN} --server=${OCP_CLUSTER2} > /dev/null 2>&1
+else
+  oc login ${OCP_CLUSTER2} -u ${OCP_CLUSTER_USER2} -p ${OCP_CLUSTER_PASSWORD2} > /dev/null 2>&1
+fi
 
 export CURRENT_ROLE=$(oc get QueueManager $QMname -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}')
 echo "Cluster 2 - Role is: ${bold}${CURRENT_ROLE}${normal}"
