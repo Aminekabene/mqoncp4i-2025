@@ -18,29 +18,35 @@ export QMname=$1
 ####
 ##    NOTE:  Make sure to logon to the recovery openshift cluster
 ####
-# Logon to the Live Cluster
-##echo "Logon to OpenShift Cluster 1"
-# Use token-based authentication if available, otherwise fall back to username/password
+# Query Cluster 1 without changing context
 if [ ! -z "$OCP_CLUSTER1_TOKEN" ]; then
-  oc login --token=${OCP_CLUSTER1_TOKEN} --server=${OCP_CLUSTER1} > /dev/null 2>&1
+  export CURRENT_ROLE=$(oc get QueueManager $QMname -n $TARGET_NAMESPACE --server=${OCP_CLUSTER1} --token=${OCP_CLUSTER1_TOKEN} -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}' 2>/dev/null)
 else
+  # Temporarily login, get info, but don't change default context
+  CURRENT_CONTEXT=$(oc config current-context 2>/dev/null)
   oc login ${OCP_CLUSTER1} -u ${OCP_CLUSTER_USER1} -p ${OCP_CLUSTER_PASSWORD1} > /dev/null 2>&1
+  export CURRENT_ROLE=$(oc get QueueManager $QMname -n $TARGET_NAMESPACE -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}' 2>/dev/null)
+  # Restore original context if it existed
+  if [ ! -z "$CURRENT_CONTEXT" ]; then
+    oc config use-context "$CURRENT_CONTEXT" > /dev/null 2>&1
+  fi
 fi
-
-export CURRENT_ROLE=$(oc get QueueManager $QMname -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}')
-echo "Cluster 1 - Role is: ${bold}${CURRENT_ROLE}${normal}" 
+echo "Cluster 1 - Role is: ${bold}${CURRENT_ROLE}${normal}"
 
 echo ""
-# Logon to the Recovery cluster
-##echo "Logon to OpenShift Cluster 2"
-# Use token-based authentication if available, otherwise fall back to username/password
+# Query Cluster 2 without changing context
 if [ ! -z "$OCP_CLUSTER2_TOKEN" ]; then
-  oc login --token=${OCP_CLUSTER2_TOKEN} --server=${OCP_CLUSTER2} > /dev/null 2>&1
+  export CURRENT_ROLE=$(oc get QueueManager $QMname -n $TARGET_NAMESPACE --server=${OCP_CLUSTER2} --token=${OCP_CLUSTER2_TOKEN} -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}' 2>/dev/null)
 else
+  # Temporarily login, get info, but don't change default context
+  CURRENT_CONTEXT=$(oc config current-context 2>/dev/null)
   oc login ${OCP_CLUSTER2} -u ${OCP_CLUSTER_USER2} -p ${OCP_CLUSTER_PASSWORD2} > /dev/null 2>&1
+  export CURRENT_ROLE=$(oc get QueueManager $QMname -n $TARGET_NAMESPACE -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}' 2>/dev/null)
+  # Restore original context if it existed
+  if [ ! -z "$CURRENT_CONTEXT" ]; then
+    oc config use-context "$CURRENT_CONTEXT" > /dev/null 2>&1
+  fi
 fi
-
-export CURRENT_ROLE=$(oc get QueueManager $QMname -o jsonpath='{.spec.queueManager.availability.nativeHAGroups.local.role}')
 echo "Cluster 2 - Role is: ${bold}${CURRENT_ROLE}${normal}"
 
 echo "done."

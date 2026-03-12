@@ -7,7 +7,10 @@ source ../../setup.properties
 export QMInstance=$1
 
 # Logon to the active cluster
-#oc login https://api.67c20883d1ee7bb0b5beada0.am1.techzone.ibm.com:6443 -u student8 -p welcometoFSMpot
-oc login $OCP_CLUSTER1 -u $OCP_CLUSTER_USER1 -p $OCP_CLUSTER_PASSWORD1 > /dev/null 2>&1
+if [ ! -z "$OCP_CLUSTER1_TOKEN" ]; then
+  oc login --token=$OCP_CLUSTER1_TOKEN --server=$OCP_CLUSTER1 > /dev/null 2>&1
+else
+  oc login $OCP_CLUSTER1 -u $OCP_CLUSTER_USER1 -p $OCP_CLUSTER_PASSWORD1 > /dev/null 2>&1
+fi
 
-oc patch QueueManager $QMInstance --type merge --patch "$(cat 5-switch-roles.yaml)"
+oc patch QueueManager $QMInstance --type merge --patch "$(cat 5-switch-roles-cluster1.yaml)"

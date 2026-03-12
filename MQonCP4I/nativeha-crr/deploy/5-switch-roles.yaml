@@ -3,4 +3,7 @@ spec:
     availability:
       nativeHAGroups:
         local:
-          role: Live
+          name: 
+          role: 
+        remotes:
+          - name: 

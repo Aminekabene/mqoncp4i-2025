@@ -1,0 +1,9 @@
+spec:
+  queueManager:
+    availability:
+      nativeHAGroups:
+        local:
+          name: live_group
+          role: Live
+        remotes:
+          - name: recovery_group

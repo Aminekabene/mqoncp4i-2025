@@ -5,21 +5,21 @@
 source ../../setup.properties
 
 export HA_DIR_DEPLOY="nativeha-crr/deploy"
-export TARGET_NAMESPACE=desjardins-mq1
-export QMInstance=desjardins-mq1-mq01ha
-export QMpre=mq01
-export QMname=mq01ha
+export TARGET_NAMESPACE=$TARGET_NAMESPACE
+export QMInstance=$QMInstance
+export QMpre=$QMpre
+export QMname=$QMname
 
 # Logon to the recovery cluster to get route information
 echo "Logging into Cluster 2 to get recovery route to patch live QMgr"
 # Use token-based authentication if available, otherwise fall back to username/password
-if [ ! -z "" ]; then
-  oc login --token= --server=https://api.yyyyyyyyyyyyyyy.ap1.techzone.ibm.com:6443
+if [ ! -z "$OCP_CLUSTER2_TOKEN" ]; then
+  oc login --token=$OCP_CLUSTER2_TOKEN --server=$OCP_CLUSTER2
 else
-  oc login https://api.yyyyyyyyyyyyyyy.ap1.techzone.ibm.com:6443 -u desjardins-mq1 -p welcometopot
+  oc login $OCP_CLUSTER2 -u $OCP_CLUSTER_USER2 -p $OCP_CLUSTER_PASSWORD2
 fi
-oc project desjardins-mq1
+oc project $TARGET_NAMESPACE
 
 ( echo "cat <<EOF" ; cat 3-live-enable-crr-template.yaml ; echo EOF ) | sh > 3-live-enable-crr.yaml
 
-./scripts/3-live-enable-patch.sh desjardins-mq1-mq01ha
+./scripts/3-live-enable-patch.sh $QMInstance

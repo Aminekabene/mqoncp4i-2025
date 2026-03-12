@@ -3,4 +3,7 @@ spec:
     availability:
       nativeHAGroups:
         local:
+          name: $GROUP_NAME
           role: $ROLE
+        remotes:
+          - name: $REMOTE_GROUP_NAME

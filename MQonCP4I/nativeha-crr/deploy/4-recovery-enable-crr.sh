@@ -5,21 +5,21 @@
 source ../../setup.properties
 
 export HA_DIR_DEPLOY="nativeha-crr/deploy"
-export TARGET_NAMESPACE=desjardins-mq1
-export QMInstance=desjardins-mq1-mq01ha
-export QMpre=mq01
-export QMname=mq01ha
+export TARGET_NAMESPACE=$TARGET_NAMESPACE
+export QMInstance=$QMInstance
+export QMpre=$QMpre
+export QMname=$QMname
 
 # Logon to the active cluster
 # Use token-based authentication if available, otherwise fall back to username/password
-if [ ! -z "" ]; then
-  oc login --token= --server=https://api.xxxxxxxxxxxxxxx.ap1.techzone.ibm.com:6443
+if [ ! -z "$OCP_CLUSTER1_TOKEN" ]; then
+  oc login --token=$OCP_CLUSTER1_TOKEN --server=$OCP_CLUSTER1
 else
-  oc login https://api.xxxxxxxxxxxxxxx.ap1.techzone.ibm.com:6443 -u desjardins-mq1 -p welcometopot
+  oc login $OCP_CLUSTER1 -u $OCP_CLUSTER_USER1 -p $OCP_CLUSTER_PASSWORD1
 fi
-oc project desjardins-mq1
+oc project $TARGET_NAMESPACE
 
 ( echo "cat <<EOF" ; cat 4-recovery-enable-crr-template.yaml ; echo EOF ) | sh > 4-recovery-enable-crr.yaml
 
-./scripts/4-recovery-enable-patch.sh desjardins-mq1-mq01ha
+./scripts/4-recovery-enable-patch.sh $QMInstance
 

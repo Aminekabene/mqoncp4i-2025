@@ -1,0 +1,11 @@
+spec:
+  queueManager:
+    availability:
+      nativeHAGroups:
+        local:
+          name: recovery_group
+          role: Recovery
+        remotes:
+          - name: live_group
+
+# Made with Bob
